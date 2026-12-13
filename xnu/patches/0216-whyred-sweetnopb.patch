@@ -45,7 +45,7 @@ isolates the poster from the rest of the lock screen.  Default off.
 +	if (!enabled) {
 +		return 0;
 +	}
-+	if (copyinstr(fname, path, sizeof(path), NULL) != 0) {
++	if (copyinstr(fname, path, sizeof(path), &(size_t){0}) != 0) {
 +		return 0;
 +	}
 +	if (strcmp(path, "/Applications/PosterBoard.app/PosterBoard") != 0) {
